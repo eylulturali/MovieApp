@@ -15,8 +15,9 @@ class SeriesViewModel {
         do {
             let fetchedSeries = try await networkService.getSeries()
             series = fetchedSeries
+            print("Dizi geldi:", series.count)
         } catch {
-            print(error)
+            print("Dizi alınamadı:", error)
         }
     }
 }
